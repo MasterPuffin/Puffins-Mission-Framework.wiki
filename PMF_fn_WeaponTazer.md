@@ -9,4 +9,6 @@ None
 Automatically handled by the event handler.
 
 The gun type and the range can be customized in the `PMF\weapon\fn_Tazer.sqf`.
+
+Sets the variable `PMF_var_PlayerTazed` to true while the player lies on the ground, wich can be used in other scripts, eg. to teleport the player when he is hit by a tazer.
 ### Example
