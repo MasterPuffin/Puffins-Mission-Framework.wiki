@@ -1,0 +1,4 @@
+To use PMF in your mission simply follow the simple steps below:
+1. Download all files and put them in your missions root directory.
+2. If you already have a description.ext, initPlayerLocal.sqf and / or onPlayerrespawn.sqf, copy the content of the new files to the old ones.
+3. You now can go to the PMF/functions.sqf file and configure it. If you don't need an addon, just comment it out with //, but keep in mind that some files depend on each other. So check the files first (they have a little note in the header what else is needed) or look up the command in the wiki. If you are not sure, just keep the function enabled.
