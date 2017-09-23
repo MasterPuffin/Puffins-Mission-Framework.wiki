@@ -6,5 +6,5 @@ None
 None
 ## Usage
 First time when it's called, godmode will be activated. Second time, will deactivate it again.
-### Example:
+### Example
 `call PMF_fn_AdminPlayerGodmode`
