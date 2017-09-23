@@ -6,5 +6,5 @@ None
 None
 ## Usage
 First time when it's called, markers will be activated. Second time, will deactivate it again.
-
+### Example:
 `call PMF_fn_AdminPlayerMarkers`
