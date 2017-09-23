@@ -7,4 +7,6 @@ Sounds must be configured in the missions description.ext
 
 **object:** Object where the sound should be played from. Can either be a variable or a syntax like `player`
 ## Usage
-`["SirenPMC",player] remoteExecCall ["PMF_fn_ObjectPlaySound"]`
+### Example
+`["SirenPMC",_vehicle] remoteExecCall ["PMF_fn_ObjectPlaySound"]`
+`["Explosion",cursortarget] remoteExecCall ["PMF_fn_ObjectPlaySound"]`
